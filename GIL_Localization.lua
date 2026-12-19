@@ -348,7 +348,7 @@ if locale == "frFR" then
 end
 
 -- RUSSIAN
--- Translated by ZamestoTV
+-- Translated by ZamestoTV (ver. 12.1.7.8)
 if locale == "ruRU" then
 L["ON"]		= "ВКЛ"
 L["OFF"]	= "ВЫКЛ"
